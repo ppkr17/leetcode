@@ -174,6 +174,7 @@
 | [0142-linked-list-cycle-ii](https://github.com/ppkr17/leetcode/tree/master/0142-linked-list-cycle-ii) |
 | [0146-lru-cache](https://github.com/ppkr17/leetcode/tree/master/0146-lru-cache) |
 | [0169-majority-element](https://github.com/ppkr17/leetcode/tree/master/0169-majority-element) |
+| [0202-happy-number](https://github.com/ppkr17/leetcode/tree/master/0202-happy-number) |
 | [0217-contains-duplicate](https://github.com/ppkr17/leetcode/tree/master/0217-contains-duplicate) |
 | [0242-valid-anagram](https://github.com/ppkr17/leetcode/tree/master/0242-valid-anagram) |
 | [0349-intersection-of-two-arrays](https://github.com/ppkr17/leetcode/tree/master/0349-intersection-of-two-arrays) |
@@ -250,6 +251,7 @@
 | [0088-merge-sorted-array](https://github.com/ppkr17/leetcode/tree/master/0088-merge-sorted-array) |
 | [0141-linked-list-cycle](https://github.com/ppkr17/leetcode/tree/master/0141-linked-list-cycle) |
 | [0142-linked-list-cycle-ii](https://github.com/ppkr17/leetcode/tree/master/0142-linked-list-cycle-ii) |
+| [0202-happy-number](https://github.com/ppkr17/leetcode/tree/master/0202-happy-number) |
 | [0234-palindrome-linked-list](https://github.com/ppkr17/leetcode/tree/master/0234-palindrome-linked-list) |
 | [0344-reverse-string](https://github.com/ppkr17/leetcode/tree/master/0344-reverse-string) |
 | [0349-intersection-of-two-arrays](https://github.com/ppkr17/leetcode/tree/master/0349-intersection-of-two-arrays) |
@@ -332,6 +334,7 @@
 | ------- |
 | [0141-linked-list-cycle](https://github.com/ppkr17/leetcode/tree/master/0141-linked-list-cycle) |
 | [0142-linked-list-cycle-ii](https://github.com/ppkr17/leetcode/tree/master/0142-linked-list-cycle-ii) |
+| [0202-happy-number](https://github.com/ppkr17/leetcode/tree/master/0202-happy-number) |
 ## Sliding Window
 |  |
 | ------- |
@@ -361,6 +364,7 @@
 | [0013-roman-to-integer](https://github.com/ppkr17/leetcode/tree/master/0013-roman-to-integer) |
 | [0070-climbing-stairs](https://github.com/ppkr17/leetcode/tree/master/0070-climbing-stairs) |
 | [0171-excel-sheet-column-number](https://github.com/ppkr17/leetcode/tree/master/0171-excel-sheet-column-number) |
+| [0202-happy-number](https://github.com/ppkr17/leetcode/tree/master/0202-happy-number) |
 | [0412-fizz-buzz](https://github.com/ppkr17/leetcode/tree/master/0412-fizz-buzz) |
 | [1281-subtract-the-product-and-sum-of-digits-of-an-integer](https://github.com/ppkr17/leetcode/tree/master/1281-subtract-the-product-and-sum-of-digits-of-an-integer) |
 | [1290-convert-binary-number-in-a-linked-list-to-integer](https://github.com/ppkr17/leetcode/tree/master/1290-convert-binary-number-in-a-linked-list-to-integer) |
