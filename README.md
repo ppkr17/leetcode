@@ -68,6 +68,7 @@
 | [0169-majority-element](https://github.com/ppkr17/leetcode/tree/master/0169-majority-element) |
 | [0217-contains-duplicate](https://github.com/ppkr17/leetcode/tree/master/0217-contains-duplicate) |
 | [0239-sliding-window-maximum](https://github.com/ppkr17/leetcode/tree/master/0239-sliding-window-maximum) |
+| [0268-missing-number](https://github.com/ppkr17/leetcode/tree/master/0268-missing-number) |
 | [0349-intersection-of-two-arrays](https://github.com/ppkr17/leetcode/tree/master/0349-intersection-of-two-arrays) |
 | [0410-split-array-largest-sum](https://github.com/ppkr17/leetcode/tree/master/0410-split-array-largest-sum) |
 | [0435-non-overlapping-intervals](https://github.com/ppkr17/leetcode/tree/master/0435-non-overlapping-intervals) |
@@ -177,6 +178,7 @@
 | [0202-happy-number](https://github.com/ppkr17/leetcode/tree/master/0202-happy-number) |
 | [0217-contains-duplicate](https://github.com/ppkr17/leetcode/tree/master/0217-contains-duplicate) |
 | [0242-valid-anagram](https://github.com/ppkr17/leetcode/tree/master/0242-valid-anagram) |
+| [0268-missing-number](https://github.com/ppkr17/leetcode/tree/master/0268-missing-number) |
 | [0349-intersection-of-two-arrays](https://github.com/ppkr17/leetcode/tree/master/0349-intersection-of-two-arrays) |
 | [0387-first-unique-character-in-a-string](https://github.com/ppkr17/leetcode/tree/master/0387-first-unique-character-in-a-string) |
 | [0460-lfu-cache](https://github.com/ppkr17/leetcode/tree/master/0460-lfu-cache) |
@@ -218,6 +220,7 @@
 | [0169-majority-element](https://github.com/ppkr17/leetcode/tree/master/0169-majority-element) |
 | [0217-contains-duplicate](https://github.com/ppkr17/leetcode/tree/master/0217-contains-duplicate) |
 | [0242-valid-anagram](https://github.com/ppkr17/leetcode/tree/master/0242-valid-anagram) |
+| [0268-missing-number](https://github.com/ppkr17/leetcode/tree/master/0268-missing-number) |
 | [0349-intersection-of-two-arrays](https://github.com/ppkr17/leetcode/tree/master/0349-intersection-of-two-arrays) |
 | [0435-non-overlapping-intervals](https://github.com/ppkr17/leetcode/tree/master/0435-non-overlapping-intervals) |
 | [0452-minimum-number-of-arrows-to-burst-balloons](https://github.com/ppkr17/leetcode/tree/master/0452-minimum-number-of-arrows-to-burst-balloons) |
@@ -354,6 +357,7 @@
 |  |
 | ------- |
 | [0034-find-first-and-last-position-of-element-in-sorted-array](https://github.com/ppkr17/leetcode/tree/master/0034-find-first-and-last-position-of-element-in-sorted-array) |
+| [0268-missing-number](https://github.com/ppkr17/leetcode/tree/master/0268-missing-number) |
 | [0349-intersection-of-two-arrays](https://github.com/ppkr17/leetcode/tree/master/0349-intersection-of-two-arrays) |
 | [0410-split-array-largest-sum](https://github.com/ppkr17/leetcode/tree/master/0410-split-array-largest-sum) |
 | [0704-binary-search](https://github.com/ppkr17/leetcode/tree/master/0704-binary-search) |
@@ -365,6 +369,7 @@
 | [0070-climbing-stairs](https://github.com/ppkr17/leetcode/tree/master/0070-climbing-stairs) |
 | [0171-excel-sheet-column-number](https://github.com/ppkr17/leetcode/tree/master/0171-excel-sheet-column-number) |
 | [0202-happy-number](https://github.com/ppkr17/leetcode/tree/master/0202-happy-number) |
+| [0268-missing-number](https://github.com/ppkr17/leetcode/tree/master/0268-missing-number) |
 | [0412-fizz-buzz](https://github.com/ppkr17/leetcode/tree/master/0412-fizz-buzz) |
 | [1281-subtract-the-product-and-sum-of-digits-of-an-integer](https://github.com/ppkr17/leetcode/tree/master/1281-subtract-the-product-and-sum-of-digits-of-an-integer) |
 | [1290-convert-binary-number-in-a-linked-list-to-integer](https://github.com/ppkr17/leetcode/tree/master/1290-convert-binary-number-in-a-linked-list-to-integer) |
@@ -460,6 +465,7 @@
 | ------- |
 | [0136-single-number](https://github.com/ppkr17/leetcode/tree/master/0136-single-number) |
 | [0191-number-of-1-bits](https://github.com/ppkr17/leetcode/tree/master/0191-number-of-1-bits) |
+| [0268-missing-number](https://github.com/ppkr17/leetcode/tree/master/0268-missing-number) |
 | [1342-number-of-steps-to-reduce-a-number-to-zero](https://github.com/ppkr17/leetcode/tree/master/1342-number-of-steps-to-reduce-a-number-to-zero) |
 ## Number Theory
 |  |
