@@ -209,6 +209,7 @@
 | [0394-decode-string](https://github.com/ppkr17/leetcode/tree/master/0394-decode-string) |
 | [0402-remove-k-digits](https://github.com/ppkr17/leetcode/tree/master/0402-remove-k-digits) |
 | [0412-fizz-buzz](https://github.com/ppkr17/leetcode/tree/master/0412-fizz-buzz) |
+| [0434-number-of-segments-in-a-string](https://github.com/ppkr17/leetcode/tree/master/0434-number-of-segments-in-a-string) |
 | [0678-valid-parenthesis-string](https://github.com/ppkr17/leetcode/tree/master/0678-valid-parenthesis-string) |
 | [0709-to-lower-case](https://github.com/ppkr17/leetcode/tree/master/0709-to-lower-case) |
 | [0771-jewels-and-stones](https://github.com/ppkr17/leetcode/tree/master/0771-jewels-and-stones) |
